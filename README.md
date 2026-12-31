@@ -21,10 +21,10 @@ I specialise in building clean data architectures and automated ETL pipelines. I
 
 ## 🌟 Featured Projects
 
-#### 📊 [Retail Analytics: Star Schema Modelling](https://github.com/amnanoor03/Retail-Analytics-Modeling)
-* **The Goal:** Transformed messy transactional data into a high-performance Star Schema for business intelligence.
-* **Tech:** SQL, PostgreSQL, PyCharm, Git.
-* **Key Achievement:** Engineered surrogate keys and enforced data integrity constraints to ensure 100% record uniqueness.
+#### 📈 [BizPulse: AI-Powered Business Intelligence Platform](https://github.com/amnanoor03/bizpulse)
+* **The Goal:** Help small shops in Pakistan understand their sales and forecast future revenue from a simple sales file.
+* **Tech:** Python, FastAPI, PostgreSQL, pandas, scikit-learn, Docker.
+* **Key Achievement:** Tests forecasts on past sales and compares them with a simple baseline.
 
 #### 🌦️ [Weather Data ETL Pipeline](https://github.com/amnanoor03/weather-data-pipeline)
 * **The Goal:** Developed an automated Python pipeline to extract real-time weather data from OpenWeatherMap API.
