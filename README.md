@@ -45,6 +45,7 @@ I specialise in building clean data architectures and automated ETL pipelines. I
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amnanoor03&layout=compact&theme=radical" />
 </p>
+
 ## 📫 Let's Connect!
 * **LinkedIn:** [www.linkedin.com/in/amnanoor24](https://www.linkedin.com/in/amnanoor24)
 * **Email:** amnanoor4539@gmail.com
